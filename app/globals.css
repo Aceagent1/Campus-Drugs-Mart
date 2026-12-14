@@ -1,0 +1,461 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-mode="dark"], [data-mode="dark"] *));
+
+@theme {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --color-ink: #0b0e10;
+  --color-pine: #16211d;
+  --color-cream: #f2f6f3;
+  --color-mint: #7cf2b4;
+  --color-coral: #ff6b4a;
+}
+
+:root {
+  --bg: #090b0d;
+  --surface: #111419;
+  --surface-2: #181d23;
+  --text: #f4f7f5;
+  --muted: #98a39e;
+  --line: #252c31;
+  --accent: #34d399;
+  --accent-text: #04130c;
+  --pine: #0b1f18;
+  --mint: #34d399;
+  --mint-ink: #04130c;
+  --coral: #ff7a66;
+  --sky: #6bb8ff;
+  --violet: #b7a6ff;
+  --amber: #f5c76a;
+  --rose: #ff9bb0;
+  --glow: transparent;
+  --shadow: 0 24px 64px -32px rgb(0 0 0 / 0.92);
+  --bottom-nav-h: calc(4rem + env(safe-area-inset-bottom, 0px));
+}
+
+/* Graphite night fallback. The active theme is injected by the root layout. */
+[data-theme="dark"] {
+  --bg: #090b0d;
+  --surface: #111419;
+  --surface-2: #181d23;
+  --text: #f4f7f5;
+  --muted: #98a39e;
+  --line: #252c31;
+  --accent: #34d399;
+  --accent-text: #04130c;
+  --pine: #0b1f18;
+  --mint: #34d399;
+  --mint-ink: #04130c;
+  --coral: #ff7a66;
+  --sky: #6bb8ff;
+  --violet: #b7a6ff;
+  --amber: #f5c76a;
+  --rose: #ff9bb0;
+  --glow: transparent;
+  --shadow: 0 24px 64px -32px rgb(0 0 0 / 0.92);
+}
+
+/* Warm-paper light fallback. The active theme is injected by the root layout. */
+[data-theme="light"] {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-2: #ece8e0;
+  --text: #1b1a18;
+  --muted: #625e57;
+  --line: #ded9cf;
+  --accent: #b23a0e;
+  --accent-text: #ffffff;
+  --pine: #12372e;
+  --mint: #0f766e;
+  --mint-ink: #ffffff;
+  --coral: #b91c1c;
+  --sky: #0369a1;
+  --violet: #6d28d9;
+  --amber: #b45309;
+  --rose: #be123c;
+  --glow: transparent;
+  --shadow: 0 18px 44px -28px rgb(63 42 22 / 0.18);
+}
+
+/*
+ * The admin console intentionally inherits the active storefront theme so the
+ * control room feels like the same product the owner sees in the shop.
+ */
+
+/* Tactile press feedback so every control feels clickable on phones. */
+@media (prefers-reduced-motion: no-preference) {
+  button:not(:disabled):active,
+  [role="button"]:active,
+  [data-pressable]:active {
+    transform: scale(0.975);
+    transition: transform 90ms ease-out;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-pine: var(--pine);
+  --color-mint: var(--mint);
+  --color-mint-ink: var(--mint-ink);
+  --color-coral: var(--coral);
+  --color-sky: var(--sky);
+  --color-violet: var(--violet);
+  --color-amber: var(--amber);
+  --color-rose: var(--rose);
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+html[data-mode="dark"] {
+  color-scheme: dark;
+}
+
+html[data-mode="light"] {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  touch-action: manipulation;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--mint);
+  color: var(--mint-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Utility: hide scrollbars on horizontal chip rows */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Utility: thin styled scrollbar for nested popup scrollers.
+   Pair with `data-lenis-prevent` + `overflow-y-auto` + `overscroll-contain`
+   so Lenis (desktop) never hijacks the wheel over a dialog/dropdown. */
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--muted) 55%, transparent) transparent;
+}
+.scroll-slim::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--muted) 55%, transparent);
+  border-radius: 999px;
+}
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Frosted surfaces for light-on-dark chrome. Flat colour only, no gradients. */
+.glass-panel {
+  background-color: var(--surface);
+  background-color: color-mix(in srgb, var(--surface) 82%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+}
+
+.glass-bar {
+  background-color: var(--bg);
+  background-color: color-mix(in srgb, var(--bg) 80%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+}
+
+/* Browser-only UI such as "Download app" disappears inside the installed app. */
+@media (display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui) {
+  .browser-only {
+    display: none !important;
+  }
+}
+
+@keyframes cdm-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: cdm-rise 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cdm-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+}
+
+.live-dot {
+  animation: cdm-pulse 2s ease-in-out infinite;
+}
+
+/* Subtle page transition on client-side navigation. Opacity only: a retained
+   transform would become the containing block for fixed mobile action bars. */
+@keyframes cdm-fade {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-enter {
+  animation: cdm-fade 180ms ease-out both;
+}
+
+/* Order-placed confetti (CSS only, no canvas). */
+@keyframes cdm-confetti {
+  0% {
+    top: -10%;
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    top: 110%;
+    opacity: 0;
+    transform: translateX(48px) rotate(560deg);
+  }
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -10%;
+  width: 8px;
+  height: 14px;
+  border-radius: 2px;
+  animation-name: cdm-confetti;
+  animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+  animation-fill-mode: both;
+}
+
+/* Soft ambient blobs behind the hero. */
+@keyframes cdm-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) scale(1.06);
+  }
+}
+
+.blob {
+  animation: cdm-float 9s ease-in-out infinite;
+}
+
+/* Deal ticker. */
+@keyframes cdm-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: cdm-marquee 28s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.text-gradient {
+  background-image: linear-gradient(100deg, #7cf2b4 0%, #ffe08a 50%, #ff6b4a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Admin modal + menu motion. */
+@keyframes cdm-admin-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cdm-admin-pop {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.admin-fade-in {
+  animation: cdm-admin-fade 180ms ease-out both;
+}
+
+.admin-pop-in {
+  animation: cdm-admin-pop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-fade-in,
+  .admin-pop-in {
+    animation: none;
+  }
+}
+
+/*
+ * Structural theme layer — themes differ by shape, type and borders, not colour alone.
+ *
+ * Colour tokens are injected on :root by themeCss() in lib/domain/themes.ts.
+ * Keying corrections on html[data-theme="<id>"] (element + attribute) gives higher
+ * specificity than that injected :root rule, so these --radius-* / --shadow values
+ * win for the active theme. Tailwind v4 radius utilities read the --radius-* vars.
+ *
+ * midnight intentionally has no overrides: the soft rounded default stays.
+ * brutalist, arcade and neon intentionally use default shapes now.
+ */
+
+/* porcelain: smaller paper corners, serif headings. */
+html[data-theme="porcelain"] {
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 0.875rem;
+  --radius-3xl: 1rem;
+}
+
+html[data-theme="porcelain"] h1,
+html[data-theme="porcelain"] h2,
+html[data-theme="porcelain"] h3,
+html[data-theme="porcelain"] h4,
+html[data-theme="porcelain"] .font-display {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0;
+}
+
+/* vapor: pill-soft corners, italic serif headings. */
+html[data-theme="vapor"] {
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
+  --radius-3xl: 2.5rem;
+}
+
+html[data-theme="vapor"] h1,
+html[data-theme="vapor"] h2,
+html[data-theme="vapor"] h3,
+html[data-theme="vapor"] h4,
+html[data-theme="vapor"] .font-display {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+/* aurora: organic large corners, serif headings. */
+html[data-theme="aurora"] {
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+html[data-theme="aurora"] h1,
+html[data-theme="aurora"] h2,
+html[data-theme="aurora"] h3,
+html[data-theme="aurora"] h4,
+html[data-theme="aurora"] .font-display {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* chrome: tighter corners, uppercase wide-tracked headings. */
+html[data-theme="chrome"] {
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+html[data-theme="chrome"] h1,
+html[data-theme="chrome"] h2,
+html[data-theme="chrome"] h3,
+html[data-theme="chrome"] h4,
+html[data-theme="chrome"] .font-display {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Receipt-style dotted leader between a label and its value; only porcelain (paper receipt) shows it. */
+.bill-leader {
+  display: none;
+  flex: 1 1 auto;
+  align-self: center;
+  min-width: 1.5rem;
+  margin: 0 0.5rem;
+  border-bottom: 2px dotted color-mix(in srgb, var(--muted) 55%, transparent);
+}
+
+html[data-theme="porcelain"] .bill-leader {
+  display: block;
+}

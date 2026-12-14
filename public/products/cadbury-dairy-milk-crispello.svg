@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Cadbury Dairy Milk Crispello">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9EE"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <g opacity="0.09"><circle cx="58" cy="58" r="8" fill="#E84C6A"/><circle cx="118" cy="58" r="8" fill="#E84C6A"/><circle cx="178" cy="58" r="8" fill="#E84C6A"/><circle cx="58" cy="118" r="8" fill="#E84C6A"/></g>
+  <path d="M104 138 q0-20 20-20 h152 q20 0 20 20 l-14 142 q-2 16-18 16 H136 q-16 0-18-16Z" fill="#fff" stroke="#E84C6A" stroke-width="3"/>
+      <path d="M106 155c55 22 133 22 188 0" fill="none" stroke="#E84C6A" stroke-width="3" opacity="0.55"/>
+      <g fill="#E84C6A" opacity="0.16"><circle cx="160" cy="205" r="17"/><circle cx="205" cy="205" r="17"/><circle cx="250" cy="205" r="17"/></g>
+  <rect x="136" y="138" width="128" height="26" rx="13" fill="#E84C6A"/>
+  <text x="200" y="156" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1" fill="#fff">CADBURY</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0A0B0D">Cadbury Dairy Milk</text><text x="200" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0A0B0D">Crispello</text>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#E84C6A" opacity="0.75">1 bar</text>
+</svg>

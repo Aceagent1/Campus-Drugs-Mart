@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Liveasy Pro Elbow Support (black)">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0E0"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <g opacity="0.09"><circle cx="58" cy="58" r="8" fill="#C45500"/><circle cx="118" cy="58" r="8" fill="#C45500"/><circle cx="178" cy="58" r="8" fill="#C45500"/><circle cx="58" cy="118" r="8" fill="#C45500"/></g>
+  <rect x="128" y="118" width="144" height="166" rx="18" fill="#fff" stroke="#C45500" stroke-width="3"/>
+      <rect x="165" y="96" width="70" height="26" rx="9" fill="#C45500"/>
+      <path d="M128 170h144" stroke="#C45500" stroke-width="3" opacity="0.6"/>
+      <g stroke="#C45500" stroke-width="6" opacity="0.2"><path d="M160 210h80"/><path d="M160 232h54"/></g>
+  <rect x="136" y="138" width="128" height="26" rx="13" fill="#C45500"/>
+  <text x="200" y="156" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1" fill="#fff">LIVEASY</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0A0B0D">Liveasy Pro Elbow</text><text x="200" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0A0B0D">Support (black)</text>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#C45500" opacity="0.75">1 pc</text>
+</svg>

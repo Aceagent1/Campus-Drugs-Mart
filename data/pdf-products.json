@@ -1,0 +1,3035 @@
+[
+  {
+    "n": 1,
+    "name": "Mamaearth Vitamin C Face Wash",
+    "size": "100 ml",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "mamaearth-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 2,
+    "name": "Mamaearth Ubtan Face Wash",
+    "size": "100 ml",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "mamaearth-ubtan-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 3,
+    "name": "Mamaearth Tea Tree Face Wash",
+    "size": "100 ml",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "mamaearth-tea-tree-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 4,
+    "name": "Dot & Key Super Bright Gel Face Wash",
+    "size": "100 ml",
+    "price": 345,
+    "group": "Face Wash",
+    "slug": "dot-key-super-bright-gel-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 5,
+    "name": "Pilgrim Detox Face Wash",
+    "size": "100 ml",
+    "price": 399,
+    "group": "Face Wash",
+    "slug": "pilgrim-detox-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 6,
+    "name": "Pilgrim Oil-Balance Gel Face Wash",
+    "size": "100 ml",
+    "price": 399,
+    "group": "Face Wash",
+    "slug": "pilgrim-oil-balance-gel-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 7,
+    "name": "Pilgrim Brightening Gel Face Wash",
+    "size": "100 ml",
+    "price": 399,
+    "group": "Face Wash",
+    "slug": "pilgrim-brightening-gel-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 8,
+    "name": "Himalaya Purifying Neem Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-purifying-neem-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 9,
+    "name": "Himalaya Hydrating Aloe Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-hydrating-aloe-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 10,
+    "name": "Himalaya Brightening Vitamin C Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-brightening-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 11,
+    "name": "Himalaya Natural Glow Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-natural-glow-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 12,
+    "name": "Himalaya Tan Removal Orange Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-tan-removal-orange-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 13,
+    "name": "Himalaya Oil Clear Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-oil-clear-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 14,
+    "name": "Himalaya Pollution Detox Charcoal Face Wash",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-pollution-detox-charcoal-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 15,
+    "name": "Himalaya Gentle Exfoliating Apricot Scrub",
+    "size": "100 ml",
+    "price": 185,
+    "group": "Face Wash",
+    "slug": "himalaya-gentle-exfoliating-apricot-scrub",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 16,
+    "name": "Himalaya Men Fresh Start Oil Clear Lemon Face Wash",
+    "size": "100 ml",
+    "price": 190,
+    "group": "Face Wash",
+    "slug": "himalaya-men-fresh-start-oil-clear-lemon-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 17,
+    "name": "Himalaya Men Intense Oil Clear Lemon Face Wash",
+    "size": "100 ml",
+    "price": 190,
+    "group": "Face Wash",
+    "slug": "himalaya-men-intense-oil-clear-lemon-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 18,
+    "name": "Himalaya Men Intense Oil Clear Neem Face Wash",
+    "size": "100 ml",
+    "price": 190,
+    "group": "Face Wash",
+    "slug": "himalaya-men-intense-oil-clear-neem-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 19,
+    "name": "Himalaya Men Bright Charge Face Wash",
+    "size": "100 ml",
+    "price": 190,
+    "group": "Face Wash",
+    "slug": "himalaya-men-bright-charge-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 20,
+    "name": "Garnier Bright Complete Vitamin C Face Wash",
+    "size": "100 g",
+    "price": 255,
+    "group": "Face Wash",
+    "slug": "garnier-bright-complete-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 21,
+    "name": "Garnier PureActive Neem Face Wash",
+    "size": "100 g",
+    "price": 245,
+    "group": "Face Wash",
+    "slug": "garnier-pureactive-neem-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 22,
+    "name": "Bombay Shaving Company Easy D-Tan Face Wash",
+    "size": "100 g",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "bombay-shaving-company-easy-d-tan-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 23,
+    "name": "Joy Skin Fruits Watermelon Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-skin-fruits-watermelon-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 24,
+    "name": "Joy Skin Fruits Strawberry Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-skin-fruits-strawberry-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 25,
+    "name": "Joy Skin Fruits Papaya Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-skin-fruits-papaya-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 26,
+    "name": "Joy Skin Fruits Lemon Brightening Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-skin-fruits-lemon-brightening-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 27,
+    "name": "Joy Skin Fruits Apple Softening Glow Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-skin-fruits-apple-softening-glow-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 28,
+    "name": "Joy Vitamin C Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 29,
+    "name": "Joy Honey & Almonds Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-honey-almonds-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 30,
+    "name": "Joy Activated Charcoal Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-activated-charcoal-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 31,
+    "name": "Joy Pure Neem Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-pure-neem-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 32,
+    "name": "Joy Pure Aloe Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-pure-aloe-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 33,
+    "name": "Joy Ubtan Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "joy-ubtan-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 34,
+    "name": "Shills Papaya Face Wash",
+    "size": "100 ml",
+    "price": 150,
+    "group": "Face Wash",
+    "slug": "shills-papaya-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 35,
+    "name": "Shills Aloe Vera Face Wash",
+    "size": "100 ml",
+    "price": 150,
+    "group": "Face Wash",
+    "slug": "shills-aloe-vera-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 36,
+    "name": "Shills Vitamin C Face Wash",
+    "size": "100 ml",
+    "price": 150,
+    "group": "Face Wash",
+    "slug": "shills-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 37,
+    "name": "Shills Neem & Tea Tree Face Wash",
+    "size": "100 ml",
+    "price": 150,
+    "group": "Face Wash",
+    "slug": "shills-neem-tea-tree-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 38,
+    "name": "Shills Cherry & Strawberry Face Wash",
+    "size": "100 ml",
+    "price": 150,
+    "group": "Face Wash",
+    "slug": "shills-cherry-strawberry-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 39,
+    "name": "Clean & Clear Foaming Face Wash",
+    "size": "100 ml",
+    "price": 215,
+    "group": "Face Wash",
+    "slug": "clean-clear-foaming-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 40,
+    "name": "Dr. Rashel Charcoal Face Wash",
+    "size": "80 ml",
+    "price": 250,
+    "group": "Face Wash",
+    "slug": "dr-rashel-charcoal-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 41,
+    "name": "Dr. Rashel De-Tan Face Wash",
+    "size": "80 ml",
+    "price": 250,
+    "group": "Face Wash",
+    "slug": "dr-rashel-de-tan-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 42,
+    "name": "Dr. Rashel Vitamin C Face Wash",
+    "size": "80 ml",
+    "price": 250,
+    "group": "Face Wash",
+    "slug": "dr-rashel-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 43,
+    "name": "Dr. Rashel White Skin Face Wash",
+    "size": "80 ml",
+    "price": 250,
+    "group": "Face Wash",
+    "slug": "dr-rashel-white-skin-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 44,
+    "name": "Dr. Rashel Korean Glass Skin Face Mask",
+    "size": "80 ml",
+    "price": 250,
+    "group": "Face Wash",
+    "slug": "dr-rashel-korean-glass-skin-face-mask",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 45,
+    "name": "Biotique Neem Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "biotique-neem-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 46,
+    "name": "Biotique Papaya Face Wash",
+    "size": "100 ml",
+    "price": 165,
+    "group": "Face Wash",
+    "slug": "biotique-papaya-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 47,
+    "name": "Lotus Herbals Face Wash",
+    "size": "100 g",
+    "price": 195,
+    "group": "Face Wash",
+    "slug": "lotus-herbals-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 48,
+    "name": "Nivea Men Dark Spot Reduction Face Wash",
+    "size": "100 g",
+    "price": 260,
+    "group": "Face Wash",
+    "slug": "nivea-men-dark-spot-reduction-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 49,
+    "name": "Nivea Men All-in-1 Charcoal Face Wash",
+    "size": "100 g",
+    "price": 260,
+    "group": "Face Wash",
+    "slug": "nivea-men-all-in-1-charcoal-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 50,
+    "name": "Nivea Men Oil Control Face Wash",
+    "size": "100 g",
+    "price": 260,
+    "group": "Face Wash",
+    "slug": "nivea-men-oil-control-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 51,
+    "name": "Beardo Ice Blast Face Wash",
+    "size": "100 ml",
+    "price": 249,
+    "group": "Face Wash",
+    "slug": "beardo-ice-blast-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 52,
+    "name": "Beardo Charcoal 3-in-1 Face Wash",
+    "size": "100 ml",
+    "price": 249,
+    "group": "Face Wash",
+    "slug": "beardo-charcoal-3-in-1-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 53,
+    "name": "Beardo De-Tan Face Wash",
+    "size": "100 ml",
+    "price": 249,
+    "group": "Face Wash",
+    "slug": "beardo-de-tan-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 54,
+    "name": "Beardo Vitamin C Face Wash",
+    "size": "100 ml",
+    "price": 249,
+    "group": "Face Wash",
+    "slug": "beardo-vitamin-c-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 55,
+    "name": "The Derma Co 2% Salicylic Acid Gel Face Wash",
+    "size": "80 ml",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "the-derma-co-2-salicylic-acid-gel-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 56,
+    "name": "The Derma Co Ceramide Anti-Acne Face Wash",
+    "size": "80 ml",
+    "price": 299,
+    "group": "Face Wash",
+    "slug": "the-derma-co-ceramide-anti-acne-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 57,
+    "name": "Dermatouch Bright & Even Skin Tone Face Wash",
+    "size": "100 ml",
+    "price": 249,
+    "group": "Face Wash",
+    "slug": "dermatouch-bright-even-skin-tone-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 58,
+    "name": "Roop Mantra Cucumber Face Wash",
+    "size": "100 ml",
+    "price": 149,
+    "group": "Face Wash",
+    "slug": "roop-mantra-cucumber-face-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 59,
+    "name": "Roop Mantra Charcoal Face Wash (black bottle)",
+    "size": "100 ml",
+    "price": 199,
+    "group": "Face Wash",
+    "slug": "roop-mantra-charcoal-face-wash-black-bottle",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 60,
+    "name": "NoMarks Anti-Pigmentation Cream",
+    "size": "25 g",
+    "price": 140,
+    "group": "Face Care, Serums & Creams",
+    "slug": "nomarks-anti-pigmentation-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 61,
+    "name": "White Tone Face Cream",
+    "size": "25 g",
+    "price": 130,
+    "group": "Face Care, Serums & Creams",
+    "slug": "white-tone-face-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 62,
+    "name": "Dr. Rashel White Skin Whitening Cream",
+    "size": "50 g",
+    "price": 249,
+    "group": "Face Care, Serums & Creams",
+    "slug": "dr-rashel-white-skin-whitening-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 63,
+    "name": "Dr. Rashel Vitamin C Cream",
+    "size": "50 g",
+    "price": 299,
+    "group": "Face Care, Serums & Creams",
+    "slug": "dr-rashel-vitamin-c-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 64,
+    "name": "Dr. Rashel White Skin Face Spots Night Cream",
+    "size": "50 g",
+    "price": 299,
+    "group": "Face Care, Serums & Creams",
+    "slug": "dr-rashel-white-skin-face-spots-night-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 65,
+    "name": "Lotus Herbals Derma Face Serum / Night Cream",
+    "size": "30 ml",
+    "price": 599,
+    "group": "Face Care, Serums & Creams",
+    "slug": "lotus-herbals-derma-face-serum-night-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 66,
+    "name": "Minimalist Face Serum",
+    "size": "30 ml",
+    "price": 599,
+    "group": "Face Care, Serums & Creams",
+    "slug": "minimalist-face-serum",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 67,
+    "name": "Shills Face Serum 2%",
+    "size": "30 ml",
+    "price": 349,
+    "group": "Face Care, Serums & Creams",
+    "slug": "shills-face-serum-2",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 68,
+    "name": "Shills Face Serum 10%",
+    "size": "30 ml",
+    "price": 349,
+    "group": "Face Care, Serums & Creams",
+    "slug": "shills-face-serum-10",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 69,
+    "name": "The Derma Co Niacinamide Face Serum",
+    "size": "30 ml",
+    "price": 599,
+    "group": "Face Care, Serums & Creams",
+    "slug": "the-derma-co-niacinamide-face-serum",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 70,
+    "name": "Dermatouch Kojic Acid 2% Moisturiser",
+    "size": "50 g",
+    "price": 349,
+    "group": "Face Care, Serums & Creams",
+    "slug": "dermatouch-kojic-acid-2-moisturiser",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 71,
+    "name": "Pilgrim Face Moisturiser / Gel (teal box)",
+    "size": "50 g",
+    "price": 349,
+    "group": "Face Care, Serums & Creams",
+    "slug": "pilgrim-face-moisturiser-gel-teal-box",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 72,
+    "name": "Garnier Bright Complete Vitamin C Serum Cream",
+    "size": "45 g",
+    "price": 295,
+    "group": "Face Care, Serums & Creams",
+    "slug": "garnier-bright-complete-vitamin-c-serum-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 73,
+    "name": "Pond's White Beauty Cream",
+    "size": "35 g",
+    "price": 175,
+    "group": "Face Care, Serums & Creams",
+    "slug": "pond-s-white-beauty-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 74,
+    "name": "Cetaphil Gentle Skin Cleanser",
+    "size": "125 ml",
+    "price": 399,
+    "group": "Face Care, Serums & Creams",
+    "slug": "cetaphil-gentle-skin-cleanser",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 75,
+    "name": "Streax Hair & Face Serum (box)",
+    "size": "45 ml",
+    "price": 249,
+    "group": "Face Care, Serums & Creams",
+    "slug": "streax-hair-face-serum-box",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 76,
+    "name": "Boro Plus Antiseptic Cream",
+    "size": "80 ml",
+    "price": 125,
+    "group": "Face Care, Serums & Creams",
+    "slug": "boro-plus-antiseptic-cream",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 77,
+    "name": "Richfeel Skin Whitening Facial Kit",
+    "size": "60 g",
+    "price": 299,
+    "group": "Face Care, Serums & Creams",
+    "slug": "richfeel-skin-whitening-facial-kit",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 78,
+    "name": "Richfeel De-Tan Facial Kit",
+    "size": "60 g",
+    "price": 299,
+    "group": "Face Care, Serums & Creams",
+    "slug": "richfeel-de-tan-facial-kit",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 79,
+    "name": "Richfeel Vitamin C Facial Kit",
+    "size": "60 g",
+    "price": 299,
+    "group": "Face Care, Serums & Creams",
+    "slug": "richfeel-vitamin-c-facial-kit",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 80,
+    "name": "Lotus Herbals Gold Facial Kit",
+    "size": "60 g",
+    "price": 349,
+    "group": "Face Care, Serums & Creams",
+    "slug": "lotus-herbals-gold-facial-kit",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 81,
+    "name": "V Wash Plus Intimate Hygiene Wash",
+    "size": "100 ml",
+    "price": 225,
+    "group": "Face Care, Serums & Creams",
+    "slug": "v-wash-plus-intimate-hygiene-wash",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 82,
+    "name": "Mamaearth Ultra Light Indian Sunscreen SPF 50",
+    "size": "50 g",
+    "price": 499,
+    "group": "Sunscreen",
+    "slug": "mamaearth-ultra-light-indian-sunscreen-spf-50",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 83,
+    "name": "Dot & Key Vitamin C + E Sunscreen SPF 50+ (orange)",
+    "size": "50 g",
+    "price": 495,
+    "group": "Sunscreen",
+    "slug": "dot-key-vitamin-c-e-sunscreen-spf-50-orange",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 84,
+    "name": "Dot & Key Blueberry Hydrate Sunscreen SPF 50+",
+    "size": "50 g",
+    "price": 495,
+    "group": "Sunscreen",
+    "slug": "dot-key-blueberry-hydrate-sunscreen-spf-50",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 85,
+    "name": "Dot & Key Sunscreen SPF 50+ (green variant 1)",
+    "size": "50 g",
+    "price": 495,
+    "group": "Sunscreen",
+    "slug": "dot-key-sunscreen-spf-50-green-variant-1",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 86,
+    "name": "Dot & Key Sunscreen SPF 50+ (green variant 2)",
+    "size": "50 g",
+    "price": 495,
+    "group": "Sunscreen",
+    "slug": "dot-key-sunscreen-spf-50-green-variant-2",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 87,
+    "name": "Biotique Sunscreen SPF 50 (box)",
+    "size": "50 ml",
+    "price": 299,
+    "group": "Sunscreen",
+    "slug": "biotique-sunscreen-spf-50-box",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 88,
+    "name": "Joy Sun Screen SPF 40",
+    "size": "50 ml",
+    "price": 180,
+    "group": "Sunscreen",
+    "slug": "joy-sun-screen-spf-40",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 89,
+    "name": "Joy Fresh Mornings Shower Gel (variant 1, blue)",
+    "size": "250 ml",
+    "price": 225,
+    "group": "Body Wash & Shower Gel",
+    "slug": "joy-fresh-mornings-shower-gel-variant-1-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 90,
+    "name": "Joy Fresh Mornings Shower Gel (variant 2, yellow)",
+    "size": "250 ml",
+    "price": 225,
+    "group": "Body Wash & Shower Gel",
+    "slug": "joy-fresh-mornings-shower-gel-variant-2-yellow",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 91,
+    "name": "Joy Fresh Mornings Shower Gel (variant 3, orange)",
+    "size": "250 ml",
+    "price": 225,
+    "group": "Body Wash & Shower Gel",
+    "slug": "joy-fresh-mornings-shower-gel-variant-3-orange",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 92,
+    "name": "Joy Fresh Mornings Shower Gel (variant 4, green)",
+    "size": "250 ml",
+    "price": 225,
+    "group": "Body Wash & Shower Gel",
+    "slug": "joy-fresh-mornings-shower-gel-variant-4-green",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 93,
+    "name": "Joy Fresh Mornings Shower Gel (variant 5, purple)",
+    "size": "250 ml",
+    "price": 225,
+    "group": "Body Wash & Shower Gel",
+    "slug": "joy-fresh-mornings-shower-gel-variant-5-purple",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 94,
+    "name": "Nivea Women Shower Gel (green)",
+    "size": "250 ml",
+    "price": 279,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-women-shower-gel-green",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 95,
+    "name": "Nivea Women Shower Gel (purple)",
+    "size": "250 ml",
+    "price": 279,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-women-shower-gel-purple",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 96,
+    "name": "Nivea Women Shower Gel (blue)",
+    "size": "250 ml",
+    "price": 279,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-women-shower-gel-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 97,
+    "name": "Nivea Men Vitality 3-in-1 Shower Gel",
+    "size": "250 ml",
+    "price": 299,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-men-vitality-3-in-1-shower-gel",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 98,
+    "name": "Nivea Men Cool Kick Shower Gel",
+    "size": "250 ml",
+    "price": 299,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-men-cool-kick-shower-gel",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 99,
+    "name": "Nivea Men Deep Impact Shower Gel",
+    "size": "250 ml",
+    "price": 299,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-men-deep-impact-shower-gel",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 100,
+    "name": "Nivea Men Active Clean Shower Gel",
+    "size": "250 ml",
+    "price": 299,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-men-active-clean-shower-gel",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 101,
+    "name": "Nivea Men Pure Impact Shower Gel",
+    "size": "250 ml",
+    "price": 299,
+    "group": "Body Wash & Shower Gel",
+    "slug": "nivea-men-pure-impact-shower-gel",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 102,
+    "name": "Dettol Icy Cool Body Wash",
+    "size": "250 ml",
+    "price": 215,
+    "group": "Body Wash & Shower Gel",
+    "slug": "dettol-icy-cool-body-wash",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 103,
+    "name": "Dettol Lime Fresh Body Wash",
+    "size": "250 ml",
+    "price": 215,
+    "group": "Body Wash & Shower Gel",
+    "slug": "dettol-lime-fresh-body-wash",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 104,
+    "name": "Biotique Body Wash (pump bottle, variant 1)",
+    "size": "200 ml",
+    "price": 275,
+    "group": "Body Wash & Shower Gel",
+    "slug": "biotique-body-wash-pump-bottle-variant-1",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 105,
+    "name": "Biotique Body Wash (pump bottle, variant 2)",
+    "size": "200 ml",
+    "price": 275,
+    "group": "Body Wash & Shower Gel",
+    "slug": "biotique-body-wash-pump-bottle-variant-2",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 106,
+    "name": "Biotique Body Wash (pump bottle, variant 3)",
+    "size": "200 ml",
+    "price": 275,
+    "group": "Body Wash & Shower Gel",
+    "slug": "biotique-body-wash-pump-bottle-variant-3",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 107,
+    "name": "Biotique Body Wash (pump bottle, variant 4)",
+    "size": "200 ml",
+    "price": 275,
+    "group": "Body Wash & Shower Gel",
+    "slug": "biotique-body-wash-pump-bottle-variant-4",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 108,
+    "name": "Biotique Body Wash (pump bottle, variant 5)",
+    "size": "200 ml",
+    "price": 275,
+    "group": "Body Wash & Shower Gel",
+    "slug": "biotique-body-wash-pump-bottle-variant-5",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 109,
+    "name": "Vaseline Deep Moisture Body Lotion",
+    "size": "400 ml",
+    "price": 399,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "vaseline-deep-moisture-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 110,
+    "name": "Vaseline Petroleum Jelly",
+    "size": "100 g",
+    "price": 105,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "vaseline-petroleum-jelly",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 111,
+    "name": "Vaseline Aloe Fresh Body Lotion (yellow)",
+    "size": "400 ml",
+    "price": 399,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "vaseline-aloe-fresh-body-lotion-yellow",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 112,
+    "name": "Boro Plus Doodh Kesar Body Lotion",
+    "size": "250 ml",
+    "price": 249,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "boro-plus-doodh-kesar-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 113,
+    "name": "Nivea Nourishing Body Milk",
+    "size": "400 ml",
+    "price": 429,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "nivea-nourishing-body-milk",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 114,
+    "name": "Nivea Body Lotion (blue bottle)",
+    "size": "400 ml",
+    "price": 429,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "nivea-body-lotion-blue-bottle",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 115,
+    "name": "Joy Skin Fruits Body Lotion (Apple)",
+    "size": "300 ml",
+    "price": 199,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "joy-skin-fruits-body-lotion-apple",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 116,
+    "name": "Joy Cocoa Rich Body Lotion",
+    "size": "300 ml",
+    "price": 199,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "joy-cocoa-rich-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 117,
+    "name": "Joy Honey & Almonds Body Lotion",
+    "size": "300 ml",
+    "price": 199,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "joy-honey-almonds-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 118,
+    "name": "Joy Pure Aloe Body Lotion",
+    "size": "300 ml",
+    "price": 199,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "joy-pure-aloe-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 119,
+    "name": "Joy Intense Moisture Body Lotion",
+    "size": "300 ml",
+    "price": 199,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "joy-intense-moisture-body-lotion",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 120,
+    "name": "Pond's Dreamflower Talc",
+    "size": "300 g",
+    "price": 210,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "pond-s-dreamflower-talc",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 121,
+    "name": "Gulabari Rose Water",
+    "size": "120 ml",
+    "price": 90,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "gulabari-rose-water",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 122,
+    "name": "Yardley London English Rose Talc",
+    "size": "250 g",
+    "price": 285,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "yardley-london-english-rose-talc",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 123,
+    "name": "Yardley London English Lavender Talc",
+    "size": "250 g",
+    "price": 285,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "yardley-london-english-lavender-talc",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 124,
+    "name": "Yardley London Jasmine / Floral Talc",
+    "size": "250 g",
+    "price": 285,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "yardley-london-jasmine-floral-talc",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 125,
+    "name": "Yardley London Morning Dew Talc (blue)",
+    "size": "250 g",
+    "price": 285,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "yardley-london-morning-dew-talc-blue",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 126,
+    "name": "Yardley London Gentleman Classic Talc (black)",
+    "size": "250 g",
+    "price": 285,
+    "group": "Body Lotion, Talc & Skin Care",
+    "slug": "yardley-london-gentleman-classic-talc-black",
+    "categorySlug": "skincare"
+  },
+  {
+    "n": 127,
+    "name": "Pilgrim Anti-Dandruff Shampoo",
+    "size": "250 ml",
+    "price": 449,
+    "group": "Hair Care",
+    "slug": "pilgrim-anti-dandruff-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 128,
+    "name": "Pilgrim Damage Repair Shampoo",
+    "size": "250 ml",
+    "price": 449,
+    "group": "Hair Care",
+    "slug": "pilgrim-damage-repair-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 129,
+    "name": "Pilgrim Spanish Rosemary & Biotin Hair Growth Oil",
+    "size": "100 ml",
+    "price": 499,
+    "group": "Hair Care",
+    "slug": "pilgrim-spanish-rosemary-biotin-hair-growth-oil",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 130,
+    "name": "Pilgrim Advanced Hair Growth Serum",
+    "size": "30 ml",
+    "price": 499,
+    "group": "Hair Care",
+    "slug": "pilgrim-advanced-hair-growth-serum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 131,
+    "name": "Pilgrim Anti-Dandruff Conditioner",
+    "size": "200 ml",
+    "price": 449,
+    "group": "Hair Care",
+    "slug": "pilgrim-anti-dandruff-conditioner",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 132,
+    "name": "Pilgrim Smoothening Conditioner",
+    "size": "200 ml",
+    "price": 449,
+    "group": "Hair Care",
+    "slug": "pilgrim-smoothening-conditioner",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 133,
+    "name": "Pilgrim Advanced Damage Repair Conditioner",
+    "size": "200 ml",
+    "price": 449,
+    "group": "Hair Care",
+    "slug": "pilgrim-advanced-damage-repair-conditioner",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 134,
+    "name": "Mamaearth Rosemary Hair Growth Oil (box)",
+    "size": "150 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "mamaearth-rosemary-hair-growth-oil-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 135,
+    "name": "Mamaearth Rosemary Shampoo (lavender bottle)",
+    "size": "250 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "mamaearth-rosemary-shampoo-lavender-bottle",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 136,
+    "name": "Mamaearth Onion Hair Fall Control Shampoo",
+    "size": "250 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "mamaearth-onion-hair-fall-control-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 137,
+    "name": "Mamaearth Onion Hair Fall Control Conditioner",
+    "size": "250 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "mamaearth-onion-hair-fall-control-conditioner",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 138,
+    "name": "Himalaya Anti Hair Fall Shampoo",
+    "size": "400 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "himalaya-anti-hair-fall-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 139,
+    "name": "Himalaya Anti-Dandruff Shampoo",
+    "size": "400 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "himalaya-anti-dandruff-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 140,
+    "name": "Himalaya Anti-Hair Fall Hair Cream",
+    "size": "100 ml",
+    "price": 120,
+    "group": "Hair Care",
+    "slug": "himalaya-anti-hair-fall-hair-cream",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 141,
+    "name": "Himalaya Anti-Dandruff Hair Cream",
+    "size": "100 ml",
+    "price": 120,
+    "group": "Hair Care",
+    "slug": "himalaya-anti-dandruff-hair-cream",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 142,
+    "name": "Himalaya Protein Hair Cream",
+    "size": "100 ml",
+    "price": 120,
+    "group": "Hair Care",
+    "slug": "himalaya-protein-hair-cream",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 143,
+    "name": "Clinic Plus Shampoo",
+    "size": "340 ml",
+    "price": 270,
+    "group": "Hair Care",
+    "slug": "clinic-plus-shampoo",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 144,
+    "name": "Dove Hair Fall Rescue Conditioner (tube)",
+    "size": "180 ml",
+    "price": 249,
+    "group": "Hair Care",
+    "slug": "dove-hair-fall-rescue-conditioner-tube",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 145,
+    "name": "Head & Shoulders 2-in-1 Shampoo + Conditioner (Cool Menthol)",
+    "size": "340 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "head-shoulders-2-in-1-shampoo-conditioner-cool-menthol",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 146,
+    "name": "Head & Shoulders 2-in-1 Shampoo + Conditioner (Smooth & Silky)",
+    "size": "340 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "head-shoulders-2-in-1-shampoo-conditioner-smooth-silky",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 147,
+    "name": "Head & Shoulders 2-in-1 Shampoo + Conditioner (Moisture)",
+    "size": "340 ml",
+    "price": 399,
+    "group": "Hair Care",
+    "slug": "head-shoulders-2-in-1-shampoo-conditioner-moisture",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 148,
+    "name": "Indulekha Bringha Hair Oil",
+    "size": "100 ml",
+    "price": 425,
+    "group": "Hair Care",
+    "slug": "indulekha-bringha-hair-oil",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 149,
+    "name": "Dabur Amla Hair Oil (40% Extra pack)",
+    "size": "275 ml",
+    "price": 165,
+    "group": "Hair Care",
+    "slug": "dabur-amla-hair-oil-40-extra-pack",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 150,
+    "name": "Bajaj Almond Drops Hair Oil",
+    "size": "200 ml",
+    "price": 190,
+    "group": "Hair Care",
+    "slug": "bajaj-almond-drops-hair-oil",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 151,
+    "name": "Parachute 100% Pure Coconut Oil",
+    "size": "200 ml",
+    "price": 105,
+    "group": "Hair Care",
+    "slug": "parachute-100-pure-coconut-oil",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 152,
+    "name": "Parachute Advansed Hair Oil (white bottle)",
+    "size": "200 ml",
+    "price": 130,
+    "group": "Hair Care",
+    "slug": "parachute-advansed-hair-oil-white-bottle",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 153,
+    "name": "Veet Professional Waxing Strips (20 strips)",
+    "size": "20 strips",
+    "price": 299,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "veet-professional-waxing-strips-20-strips",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 154,
+    "name": "Honey Pass Hot Wax Monsoon Proof (Chocolate)",
+    "size": "600 g",
+    "price": 450,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "honey-pass-hot-wax-monsoon-proof-chocolate",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 155,
+    "name": "Honey Pass Hot Wax Monsoon Proof (Gold)",
+    "size": "600 g",
+    "price": 450,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "honey-pass-hot-wax-monsoon-proof-gold",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 156,
+    "name": "Honey Pass Hot Wax Monsoon Proof (Aloe, green)",
+    "size": "600 g",
+    "price": 450,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "honey-pass-hot-wax-monsoon-proof-aloe-green",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 157,
+    "name": "Honey Pass Hot Wax Monsoon Proof (Blue)",
+    "size": "600 g",
+    "price": 450,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "honey-pass-hot-wax-monsoon-proof-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 158,
+    "name": "Veet Pure Hair Removal Cream",
+    "size": "50 g",
+    "price": 99,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "veet-pure-hair-removal-cream",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 159,
+    "name": "Veet Silk & Fresh Hair Removal Cream",
+    "size": "50 g",
+    "price": 99,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "veet-silk-fresh-hair-removal-cream",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 160,
+    "name": "Elois Hair Removal Cream (variant 1)",
+    "size": "50 g",
+    "price": 95,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "elois-hair-removal-cream-variant-1",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 161,
+    "name": "Elois Hair Removal Cream (variant 2)",
+    "size": "50 g",
+    "price": 95,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "elois-hair-removal-cream-variant-2",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 162,
+    "name": "Beardo Hair Removal Spray",
+    "size": "200 ml",
+    "price": 449,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "beardo-hair-removal-spray",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 163,
+    "name": "Charcoal Shaving Foam (black can, brand unclear)",
+    "size": "200 g",
+    "price": 225,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "charcoal-shaving-foam-black-can-brand-unclear",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 164,
+    "name": "Bombay Shaving Company Sensi Smart 3 Razor",
+    "size": "1 pc",
+    "price": 149,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "bombay-shaving-company-sensi-smart-3-razor",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 165,
+    "name": "Gillette Smach3 Cartridges (6 + 2 free)",
+    "size": "8 pcs",
+    "price": 499,
+    "group": "Hair Removal, Wax & Shaving",
+    "slug": "gillette-smach3-cartridges-6-2-free",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 166,
+    "name": "Bellavita CEO Man Eau de Parfum",
+    "size": "100 ml",
+    "price": 899,
+    "group": "Perfumes",
+    "slug": "bellavita-ceo-man-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 167,
+    "name": "Bellavita White Oud Eau de Parfum",
+    "size": "100 ml",
+    "price": 899,
+    "group": "Perfumes",
+    "slug": "bellavita-white-oud-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 168,
+    "name": "Bellavita Oud Aquatic Eau de Parfum",
+    "size": "100 ml",
+    "price": 899,
+    "group": "Perfumes",
+    "slug": "bellavita-oud-aquatic-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 169,
+    "name": "Bellavita Honey Oud Eau de Parfum",
+    "size": "100 ml",
+    "price": 899,
+    "group": "Perfumes",
+    "slug": "bellavita-honey-oud-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 170,
+    "name": "Bellavita Fresh Eau de Parfum (teal box)",
+    "size": "100 ml",
+    "price": 899,
+    "group": "Perfumes",
+    "slug": "bellavita-fresh-eau-de-parfum-teal-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 171,
+    "name": "Denver Original Perfume (black box)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "denver-original-perfume-black-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 172,
+    "name": "Denver Perfume (green box)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "denver-perfume-green-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 173,
+    "name": "Denver Perfume (cream/gold box)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "denver-perfume-cream-gold-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 174,
+    "name": "Ramsons Red ZX Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-red-zx-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 175,
+    "name": "Ramsons La Opale Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-la-opale-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 176,
+    "name": "Ramsons Secret Code Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-secret-code-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 177,
+    "name": "Ramsons Once More Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-once-more-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 178,
+    "name": "Ramsons Stud Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-stud-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 179,
+    "name": "Ramsons Rhymes Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-rhymes-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 180,
+    "name": "Ramsons Midnight Eau de Parfum",
+    "size": "30 ml",
+    "price": 399,
+    "group": "Perfumes",
+    "slug": "ramsons-midnight-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 181,
+    "name": "Fogg Fragrance Perfume (box, green)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "fogg-fragrance-perfume-box-green",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 182,
+    "name": "Fogg Fragrance Perfume (box, blue)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "fogg-fragrance-perfume-box-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 183,
+    "name": "Fogg Fragrance Perfume (box, red)",
+    "size": "100 ml",
+    "price": 349,
+    "group": "Perfumes",
+    "slug": "fogg-fragrance-perfume-box-red",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 184,
+    "name": "Beardo Whisky Smoke Eau de Parfum",
+    "size": "100 ml",
+    "price": 599,
+    "group": "Perfumes",
+    "slug": "beardo-whisky-smoke-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 185,
+    "name": "Beardo Godfather Eau de Parfum",
+    "size": "100 ml",
+    "price": 599,
+    "group": "Perfumes",
+    "slug": "beardo-godfather-eau-de-parfum",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 186,
+    "name": "Envogue Glow Perfume (pink box)",
+    "size": "50 ml",
+    "price": 249,
+    "group": "Perfumes",
+    "slug": "envogue-glow-perfume-pink-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 187,
+    "name": "Envogue Glow Perfume (yellow box)",
+    "size": "50 ml",
+    "price": 249,
+    "group": "Perfumes",
+    "slug": "envogue-glow-perfume-yellow-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 188,
+    "name": "Yardley London Luxury Perfume Gift Set",
+    "size": "4 x 18 ml",
+    "price": 799,
+    "group": "Perfumes",
+    "slug": "yardley-london-luxury-perfume-gift-set",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 189,
+    "name": "Yardley London Gentleman Luxury Perfume Gift Set",
+    "size": "4 x 18 ml",
+    "price": 799,
+    "group": "Perfumes",
+    "slug": "yardley-london-gentleman-luxury-perfume-gift-set",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 190,
+    "name": "Bellavita CEO Man Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-ceo-man-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 191,
+    "name": "Bellavita YOU! Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-you-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 192,
+    "name": "Bellavita Klub Man Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-klub-man-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 193,
+    "name": "Bellavita Fresh Musk Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-fresh-musk-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 194,
+    "name": "Bellavita Skai Aquatic Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-skai-aquatic-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 195,
+    "name": "Bellavita Oud White Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-oud-white-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 196,
+    "name": "Bellavita Honey Oud Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bellavita-honey-oud-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 197,
+    "name": "Denver Original Deodorant",
+    "size": "165 ml",
+    "price": 245,
+    "group": "Deodorants & Body Sprays",
+    "slug": "denver-original-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 198,
+    "name": "Denver Hamilton Deodorant",
+    "size": "165 ml",
+    "price": 245,
+    "group": "Deodorants & Body Sprays",
+    "slug": "denver-hamilton-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 199,
+    "name": "Denver Black Deodorant",
+    "size": "165 ml",
+    "price": 245,
+    "group": "Deodorants & Body Sprays",
+    "slug": "denver-black-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 200,
+    "name": "Denver Imperial Deodorant (green can)",
+    "size": "165 ml",
+    "price": 245,
+    "group": "Deodorants & Body Sprays",
+    "slug": "denver-imperial-deodorant-green-can",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 201,
+    "name": "Fogg Body Spray (red)",
+    "size": "120 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-body-spray-red",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 202,
+    "name": "Fogg Body Spray (blue)",
+    "size": "120 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-body-spray-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 203,
+    "name": "Fogg Body Spray (teal)",
+    "size": "120 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-body-spray-teal",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 204,
+    "name": "Fogg Body Spray (black)",
+    "size": "120 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-body-spray-black",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 205,
+    "name": "Fogg Master Deodorant (white)",
+    "size": "120 ml",
+    "price": 229,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-master-deodorant-white",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 206,
+    "name": "Fogg Master Deodorant (black)",
+    "size": "120 ml",
+    "price": 229,
+    "group": "Deodorants & Body Sprays",
+    "slug": "fogg-master-deodorant-black",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 207,
+    "name": "Park Avenue Voyage Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "park-avenue-voyage-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 208,
+    "name": "Park Avenue Deodorant (red/blue variants)",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "park-avenue-deodorant-red-blue-variants",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 209,
+    "name": "Beardo Whisky Smoke Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "beardo-whisky-smoke-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 210,
+    "name": "Beardo Godfather Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "beardo-godfather-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 211,
+    "name": "Beardo Falcon / Sea Sodium Deodorant",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "beardo-falcon-sea-sodium-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 212,
+    "name": "Kamasutra (KS) Black Deodorant (marked ₹99)",
+    "size": "150 ml",
+    "price": 99,
+    "group": "Deodorants & Body Sprays",
+    "slug": "kamasutra-ks-black-deodorant-marked-99",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 213,
+    "name": "Kamasutra (KS) Spark Deodorant",
+    "size": "150 ml",
+    "price": 99,
+    "group": "Deodorants & Body Sprays",
+    "slug": "kamasutra-ks-spark-deodorant",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 214,
+    "name": "Eva Women's Deodorant (red)",
+    "size": "125 ml",
+    "price": 199,
+    "group": "Deodorants & Body Sprays",
+    "slug": "eva-women-s-deodorant-red",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 215,
+    "name": "Eva Women's Deodorant (purple)",
+    "size": "125 ml",
+    "price": 199,
+    "group": "Deodorants & Body Sprays",
+    "slug": "eva-women-s-deodorant-purple",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 216,
+    "name": "Bombay Shaving Company Tokyo Body Spray",
+    "size": "150 ml",
+    "price": 249,
+    "group": "Deodorants & Body Sprays",
+    "slug": "bombay-shaving-company-tokyo-body-spray",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 217,
+    "name": "Nivea Men Roll-On (dark blue)",
+    "size": "50 ml",
+    "price": 199,
+    "group": "Deodorants & Body Sprays",
+    "slug": "nivea-men-roll-on-dark-blue",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 218,
+    "name": "Nivea Deodorant Roll-On (white)",
+    "size": "50 ml",
+    "price": 199,
+    "group": "Deodorants & Body Sprays",
+    "slug": "nivea-deodorant-roll-on-white",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 219,
+    "name": "Himalaya Almond & Rose Soap",
+    "size": "125 g",
+    "price": 52,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "himalaya-almond-rose-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 220,
+    "name": "Medimix Ayurvedic Classic Soap",
+    "size": "125 g",
+    "price": 52,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "medimix-ayurvedic-classic-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 221,
+    "name": "Medimix Sandal & Eladi Soap",
+    "size": "125 g",
+    "price": 52,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "medimix-sandal-eladi-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 222,
+    "name": "Fiama Gel Bar Blackcurrant & Bearberry (pack of 3)",
+    "size": "3 x 125 g",
+    "price": 285,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "fiama-gel-bar-blackcurrant-bearberry-pack-of-3",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 223,
+    "name": "Fiama Gel Bar Peach & Avocado (pack of 3)",
+    "size": "3 x 125 g",
+    "price": 285,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "fiama-gel-bar-peach-avocado-pack-of-3",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 224,
+    "name": "Fiama Gel Bar Honey Oud / Mandarin (pack of 3)",
+    "size": "3 x 125 g",
+    "price": 285,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "fiama-gel-bar-honey-oud-mandarin-pack-of-3",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 225,
+    "name": "Moti Rose Soap",
+    "size": "150 g",
+    "price": 48,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "moti-rose-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 226,
+    "name": "Moti Gold Soap",
+    "size": "150 g",
+    "price": 48,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "moti-gold-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 227,
+    "name": "Pears Pure & Gentle Soap",
+    "size": "125 g",
+    "price": 80,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "pears-pure-gentle-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 228,
+    "name": "Dove Cream Beauty Bar",
+    "size": "100 g",
+    "price": 78,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dove-cream-beauty-bar",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 229,
+    "name": "Cinthol Original Soap (yellow box)",
+    "size": "100 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "cinthol-original-soap-yellow-box",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 230,
+    "name": "Cinthol Lime Fresh Soap",
+    "size": "100 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "cinthol-lime-fresh-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 231,
+    "name": "Lux Soft Touch Soap",
+    "size": "100 g",
+    "price": 40,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "lux-soft-touch-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 232,
+    "name": "Lux Fresh Splash Soap",
+    "size": "100 g",
+    "price": 40,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "lux-fresh-splash-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 233,
+    "name": "Santoor Sandal & Turmeric Soap",
+    "size": "100 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "santoor-sandal-turmeric-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 234,
+    "name": "Lifebuoy Total 10 Soap (red)",
+    "size": "100 g",
+    "price": 36,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "lifebuoy-total-10-soap-red",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 235,
+    "name": "Dettol Original Soap",
+    "size": "75 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dettol-original-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 236,
+    "name": "No.1 Soap (yellow)",
+    "size": "100 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "no-1-soap-yellow",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 237,
+    "name": "Vivel Soap",
+    "size": "100 g",
+    "price": 45,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "vivel-soap",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 238,
+    "name": "Dettol Original Handwash Refill Pouch (Buy 2 Get 1 Free)",
+    "size": "750 ml",
+    "price": 185,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dettol-original-handwash-refill-pouch-buy-2-get-1-free",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 239,
+    "name": "Dr. Rashel Aloe Vera Wet Wipes",
+    "size": "30 pcs",
+    "price": 99,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dr-rashel-aloe-vera-wet-wipes",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 240,
+    "name": "Dr. Rashel Strawberry Wet Wipes",
+    "size": "30 pcs",
+    "price": 99,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dr-rashel-strawberry-wet-wipes",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 241,
+    "name": "Dr. Rashel Vitamin C / Orange Wet Wipes",
+    "size": "30 pcs",
+    "price": 99,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "dr-rashel-vitamin-c-orange-wet-wipes",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 242,
+    "name": "Lavender Wet Wipes (pink/purple pack)",
+    "size": "30 pcs",
+    "price": 99,
+    "group": "Soaps, Handwash & Wipes",
+    "slug": "lavender-wet-wipes-pink-purple-pack",
+    "categorySlug": "personal-care"
+  },
+  {
+    "n": 243,
+    "name": "GUBB Bath Sponge / Loofah (pink pouch)",
+    "size": "1 pc",
+    "price": 99,
+    "group": "Other Items",
+    "slug": "gubb-bath-sponge-loofah-pink-pouch",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 244,
+    "name": "GUBB Grooming Tool Set (green pouch)",
+    "size": "1 set",
+    "price": 149,
+    "group": "Other Items",
+    "slug": "gubb-grooming-tool-set-green-pouch",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 245,
+    "name": "Everblu Packaged Drinking Water",
+    "size": "1 L",
+    "price": 20,
+    "group": "Other Items",
+    "slug": "everblu-packaged-drinking-water",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 246,
+    "name": "Parle Rik Rak Chocolate Wafer Biscuit",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-rik-rak-chocolate-wafer-biscuit",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 247,
+    "name": "Parle Rik Rak Orange Wafer Biscuit",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-rik-rak-orange-wafer-biscuit",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 248,
+    "name": "Parle Hide & Seek Black Bourbon Choco Creme (special pack)",
+    "size": "100 g",
+    "price": 40,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-hide-seek-black-bourbon-choco-creme-special-pack",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 249,
+    "name": "Parle Hide & Seek Black Bourbon (small pack)",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-hide-seek-black-bourbon-small-pack",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 250,
+    "name": "Parle Hide & Seek Milano Choco Chip Cookies",
+    "size": "75 g",
+    "price": 30,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-hide-seek-milano-choco-chip-cookies",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 251,
+    "name": "Britannia Bourbon Cream Biscuit (purple)",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-bourbon-cream-biscuit-purple",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 252,
+    "name": "Parle-G Original Gluco Biscuits (12.5% extra)",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-g-original-gluco-biscuits-12-5-extra",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 253,
+    "name": "Parle-G Gold Biscuits (22% extra)",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-g-gold-biscuits-22-extra",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 254,
+    "name": "TOP Rich Butter Biscuits",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "top-rich-butter-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 255,
+    "name": "Parle Krackjack Sweet & Salty Biscuits",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "parle-krackjack-sweet-salty-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 256,
+    "name": "Dream Cream Biscuits",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "dream-cream-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 257,
+    "name": "Britannia 50-50 Maska Chaska",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-50-50-maska-chaska",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 258,
+    "name": "Britannia Marie Gold Biscuits",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-marie-gold-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 259,
+    "name": "Britannia Good Day Cashew Cookies",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-good-day-cashew-cookies",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 260,
+    "name": "Coconut Cookies (yellow pack)",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "coconut-cookies-yellow-pack",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 261,
+    "name": "Oreo Vanilla Creme Biscuits",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "oreo-vanilla-creme-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 262,
+    "name": "Lotus Biscoff Original Biscuits",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "lotus-biscoff-original-biscuits",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 263,
+    "name": "Malkist Cheese Crunchy Layered Crackers",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "malkist-cheese-crunchy-layered-crackers",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 264,
+    "name": "Haldiram's Rusky Classic Toast",
+    "size": "150 g",
+    "price": 70,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "haldiram-s-rusky-classic-toast",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 265,
+    "name": "Britannia Treat Croissant Vanilla Creme",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-treat-croissant-vanilla-creme",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 266,
+    "name": "Britannia Treat Croissant Cocoa Creme",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-treat-croissant-cocoa-creme",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 267,
+    "name": "Anmol Swiss Roll Vanilla (marked MRP: 12 x 30 g = Rs 120)",
+    "size": "30 g",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "anmol-swiss-roll-vanilla-marked-mrp-12-x-30-g-rs-120",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 268,
+    "name": "Anmol Swiss Roll Strawberry (marked MRP: 12 x 30 g = Rs 120)",
+    "size": "30 g",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "anmol-swiss-roll-strawberry-marked-mrp-12-x-30-g-rs-120",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 269,
+    "name": "Anmol Yo-Lo Choco Filled Cake (marked Rs 20)",
+    "size": "1 pc",
+    "price": 20,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "anmol-yo-lo-choco-filled-cake-marked-rs-20",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 270,
+    "name": "Anmol Peanut Butter Cake",
+    "size": "1 pc",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "anmol-peanut-butter-cake",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 271,
+    "name": "Britannia Fudge It Choco Cake",
+    "size": "1 pc",
+    "price": 10,
+    "group": "Biscuits, Cookies & Cakes",
+    "slug": "britannia-fudge-it-choco-cake",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 272,
+    "name": "Cadbury Dairy Milk Chocolate (10% extra)",
+    "size": "1 bar",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "cadbury-dairy-milk-chocolate-10-extra",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 273,
+    "name": "Cadbury Dairy Milk Crispello",
+    "size": "1 bar",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "cadbury-dairy-milk-crispello",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 274,
+    "name": "Cadbury 5 Star Softer Bar",
+    "size": "1 bar",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "cadbury-5-star-softer-bar",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 275,
+    "name": "Cadbury Perk Duo Pack",
+    "size": "1 pack",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "cadbury-perk-duo-pack",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 276,
+    "name": "Cadbury Fuse",
+    "size": "1 bar",
+    "price": 20,
+    "group": "Chocolates & Confectionery",
+    "slug": "cadbury-fuse-p276",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 277,
+    "name": "Nestle KitKat (box of 42, marked Rs 420)",
+    "size": "11.8 g",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "nestle-kitkat-box-of-42-marked-rs-420",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 278,
+    "name": "Nestle Munch King Size",
+    "size": "1 bar",
+    "price": 10,
+    "group": "Chocolates & Confectionery",
+    "slug": "nestle-munch-king-size",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 279,
+    "name": "Snickers Butterscotch",
+    "size": "1 bar",
+    "price": 50,
+    "group": "Chocolates & Confectionery",
+    "slug": "snickers-butterscotch",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 280,
+    "name": "Snickers Peanut",
+    "size": "1 bar",
+    "price": 50,
+    "group": "Chocolates & Confectionery",
+    "slug": "snickers-peanut",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 281,
+    "name": "Gaia Sport Granola Bar",
+    "size": "1 bar",
+    "price": 40,
+    "group": "Chocolates & Confectionery",
+    "slug": "gaia-sport-granola-bar",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 282,
+    "name": "Lay's Classic Salted",
+    "size": "1 pack",
+    "price": 48,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "lay-s-classic-salted-p282",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 283,
+    "name": "Lay's American Style Cream & Onion",
+    "size": "1 pack",
+    "price": 48,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "lay-s-american-style-cream-onion",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 284,
+    "name": "Lay's India's Magic Masala",
+    "size": "1 pack",
+    "price": 48,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "lay-s-india-s-magic-masala",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 285,
+    "name": "Lay's Spanish Tomato Tango",
+    "size": "1 pack",
+    "price": 48,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "lay-s-spanish-tomato-tango",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 286,
+    "name": "Haldiram's Classic Salted Chips",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-classic-salted-chips",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 287,
+    "name": "Haldiram's Cream & Onion Chips (blue)",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-cream-onion-chips-blue",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 288,
+    "name": "Haldiram's Aloo Bhujia Sev",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-aloo-bhujia-sev",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 289,
+    "name": "Haldiram's Bikaneri Bhujia",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-bikaneri-bhujia",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 290,
+    "name": "Haldiram's Moong Dal",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-moong-dal",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 291,
+    "name": "Haldiram's Khatta Meetha",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-khatta-meetha",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 292,
+    "name": "Haldiram's Soya Sticks",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-soya-sticks",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 293,
+    "name": "Haldiram's Panchratan Mix",
+    "size": "150 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "haldiram-s-panchratan-mix",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 294,
+    "name": "Kurkure Green Chutney Rajasthani Style",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "kurkure-green-chutney-rajasthani-style",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 295,
+    "name": "Kurkure Masala Munch (50% extra)",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "kurkure-masala-munch-50-extra",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 296,
+    "name": "Too Yumm Chips Tangy Tomato (red)",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "too-yumm-chips-tangy-tomato-red",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 297,
+    "name": "Too Yumm Chips Cream & Onion (green)",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "too-yumm-chips-cream-onion-green",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 298,
+    "name": "Too Yumm Hot & Sweet Chips",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "too-yumm-hot-sweet-chips",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 299,
+    "name": "Too Yumm Triple Tadka Chips",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "too-yumm-triple-tadka-chips",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 300,
+    "name": "Too Yumm Cornados Extra Cheesy",
+    "size": "1 pack",
+    "price": 20,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "too-yumm-cornados-extra-cheesy",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 301,
+    "name": "Pringles Original (red can)",
+    "size": "40 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "pringles-original-red-can",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 302,
+    "name": "Pringles (orange can)",
+    "size": "40 g",
+    "price": 55,
+    "group": "Chips, Namkeen & Snacks",
+    "slug": "pringles-orange-can",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 303,
+    "name": "Maggi Cuppa Mania Masala",
+    "size": "1 cup",
+    "price": 40,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "maggi-cuppa-mania-masala",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 304,
+    "name": "Maggi Cuppa Noodles Cheese",
+    "size": "1 cup",
+    "price": 40,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "maggi-cuppa-noodles-cheese",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 305,
+    "name": "Instant Cup Noodles (green cup, brand unclear)",
+    "size": "1 cup",
+    "price": 40,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "instant-cup-noodles-green-cup-brand-unclear",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 306,
+    "name": "Instant Cup Noodles (orange cup, brand unclear)",
+    "size": "1 cup",
+    "price": 40,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "instant-cup-noodles-orange-cup-brand-unclear",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 307,
+    "name": "Saffola Masala Oats Masala & Coriander",
+    "size": "39 g",
+    "price": 20,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "saffola-masala-oats-masala-coriander",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 308,
+    "name": "Saffola Masala Oats Peppy Tomato",
+    "size": "39 g",
+    "price": 20,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "saffola-masala-oats-peppy-tomato",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 309,
+    "name": "Saffola Masala Oats Veggie Twist",
+    "size": "39 g",
+    "price": 20,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "saffola-masala-oats-veggie-twist",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 310,
+    "name": "Ching's Secret Sweet Corn Soup",
+    "size": "1 sachet",
+    "price": 25,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "ching-s-secret-sweet-corn-soup",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 311,
+    "name": "Ching's Secret Manchow Soup",
+    "size": "1 sachet",
+    "price": 25,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "ching-s-secret-manchow-soup",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 312,
+    "name": "Nescafe Classic Instant Coffee (jar)",
+    "size": "50 g",
+    "price": 190,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "nescafe-classic-instant-coffee-jar",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 313,
+    "name": "Bru Instant Coffee (pouch)",
+    "size": "50 g",
+    "price": 105,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "bru-instant-coffee-pouch",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 314,
+    "name": "Peanut Butter Jar (brand unclear)",
+    "size": "340 g",
+    "price": 199,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "peanut-butter-jar-brand-unclear",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 315,
+    "name": "Kissan Fresh Tomato Ketchup (pouch)",
+    "size": "200 g",
+    "price": 55,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "kissan-fresh-tomato-ketchup-pouch",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 316,
+    "name": "Paper Boat Jamun Kala Khatta",
+    "size": "150 ml",
+    "price": 30,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "paper-boat-jamun-kala-khatta",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 317,
+    "name": "Paper Boat Apple Juice (pink pouch)",
+    "size": "150 ml",
+    "price": 30,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "paper-boat-apple-juice-pink-pouch",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 318,
+    "name": "Paper Boat Coconut Water (white bottle)",
+    "size": "200 ml",
+    "price": 40,
+    "group": "Instant Food, Coffee & Beverages",
+    "slug": "paper-boat-coconut-water-white-bottle",
+    "categorySlug": "snacks-drinks"
+  },
+  {
+    "n": 319,
+    "name": "Good Knight Flash Liquid Refill",
+    "size": "45 ml",
+    "price": 78,
+    "group": "Mosquito Repellents",
+    "slug": "good-knight-flash-liquid-refill",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 320,
+    "name": "Good Knight Flash Machine + Refill Combo",
+    "size": "1 combo",
+    "price": 99,
+    "group": "Mosquito Repellents",
+    "slug": "good-knight-flash-machine-refill-combo",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 321,
+    "name": "Good Knight Maha Jumbo Coil",
+    "size": "10 coils",
+    "price": 80,
+    "group": "Mosquito Repellents",
+    "slug": "good-knight-maha-jumbo-coil",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 322,
+    "name": "Mortein Power Booster Coil",
+    "size": "10 coils",
+    "price": 70,
+    "group": "Mosquito Repellents",
+    "slug": "mortein-power-booster-coil",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 323,
+    "name": "Mortein Machine + Refill Combo",
+    "size": "1 combo",
+    "price": 99,
+    "group": "Mosquito Repellents",
+    "slug": "mortein-machine-refill-combo",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 324,
+    "name": "Maxo Liquid Vaporizer Machine + Refill",
+    "size": "1 combo",
+    "price": 99,
+    "group": "Mosquito Repellents",
+    "slug": "maxo-liquid-vaporizer-machine-refill",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 325,
+    "name": "Maxo Liquid Vaporizer Refill",
+    "size": "45 ml",
+    "price": 75,
+    "group": "Mosquito Repellents",
+    "slug": "maxo-liquid-vaporizer-refill",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 326,
+    "name": "All Out Ultra Machine + Refill",
+    "size": "1 combo",
+    "price": 99,
+    "group": "Mosquito Repellents",
+    "slug": "all-out-ultra-machine-refill",
+    "categorySlug": "daily-needs"
+  },
+  {
+    "n": 327,
+    "name": "Dettol Antiseptic Liquid",
+    "size": "60 ml",
+    "price": 55,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "dettol-antiseptic-liquid",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 328,
+    "name": "Dettol Antiseptic Liquid",
+    "size": "125 ml",
+    "price": 100,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "dettol-antiseptic-liquid-p328",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 329,
+    "name": "Moov Pain Relief Cream",
+    "size": "15 g",
+    "price": 95,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "moov-pain-relief-cream",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 330,
+    "name": "Zandu Ultra Power Pain Balm",
+    "size": "8 ml",
+    "price": 75,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "zandu-ultra-power-pain-balm",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 331,
+    "name": "Liveasy Open Patella Knee Cap",
+    "size": "1 pc",
+    "price": 599,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-open-patella-knee-cap",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 332,
+    "name": "Liveasy Pro Knee Cap (black)",
+    "size": "1 pc",
+    "price": 799,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-pro-knee-cap-black",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 333,
+    "name": "Liveasy Pro Elbow Support (black)",
+    "size": "1 pc",
+    "price": 449,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-pro-elbow-support-black",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 334,
+    "name": "Liveasy Elbow Support",
+    "size": "1 pc",
+    "price": 349,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-elbow-support",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 335,
+    "name": "Liveasy Nebulizer",
+    "size": "1 pc",
+    "price": 1499,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-nebulizer",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 336,
+    "name": "Liveasy Automatic Blood Pressure Monitor",
+    "size": "1 pc",
+    "price": 1799,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-automatic-blood-pressure-monitor",
+    "categorySlug": "health-wellness"
+  },
+  {
+    "n": 337,
+    "name": "Liveasy Steam Vaporizer",
+    "size": "1 pc",
+    "price": 799,
+    "group": "Health, Pain Relief & Supports",
+    "slug": "liveasy-steam-vaporizer",
+    "categorySlug": "health-wellness"
+  }
+]

@@ -1,0 +1,10 @@
+# Netlify deployment for Campus Drugs Mart (Next.js runtime).
+# The @netlify/plugin-nextjs plugin runs the Next.js server features
+# (API routes, middleware, cookies) as Netlify Functions.
+# Database and photo storage live in Supabase - see README.txt.
+
+[build]
+  command = "npm run build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

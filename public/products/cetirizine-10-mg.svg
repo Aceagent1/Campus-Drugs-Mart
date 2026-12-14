@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Cetirizine 10 mg">
+  <rect width="400" height="400" rx="24" fill="#E2F7F7"/>
+  <circle cx="330" cy="70" r="46" fill="#00A6A6" opacity="0.08"/>
+  <rect x="120" y="118" width="160" height="164" rx="14" fill="#fff" stroke="#00A6A6" stroke-width="3"/><g fill="#00A6A6" opacity="0.16"><rect x="145" y="145" width="42" height="26" rx="13"/><rect x="203" y="145" width="42" height="26" rx="13"/><rect x="145" y="187" width="42" height="26" rx="13"/><rect x="203" y="187" width="42" height="26" rx="13"/><rect x="145" y="229" width="42" height="26" rx="13"/><rect x="203" y="229" width="42" height="26" rx="13"/></g>
+  <rect x="132" y="138" width="136" height="26" rx="13" fill="#00A6A6"/>
+  <text x="200" y="156" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1" fill="#fff">CETIRIZINE</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0A0B0D">Cetirizine 10 mg</text>
+</svg>
